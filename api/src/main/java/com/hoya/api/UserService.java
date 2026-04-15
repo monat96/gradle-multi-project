@@ -1,12 +1,12 @@
 package com.hoya.api;
 
-import com.hoya.common.StringTool;
 import com.hoya.domain.User;
+import org.apache.commons.lang3.StringUtils;
 
 public class UserService {
 
     public User createUser(String rawName) {
-        String preprocessed = StringTool.normalize(rawName);
-        return new User(preprocessed);
+        String trimmed = StringUtils.strip(rawName);
+        return new User(trimmed);
     }
 }
