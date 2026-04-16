@@ -1,7 +1,8 @@
 plugins {
     `java-library`
+    id("java-conventions")
 }
 
 dependencies {
-    implementation("org.apache.commons:commons-lang3:3.20.0")
+    implementation(libs.commons.lang3)
 }
