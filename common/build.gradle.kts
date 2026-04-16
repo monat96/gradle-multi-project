@@ -3,5 +3,5 @@ plugins {
 }
 
 dependencies {
-    api("org.apache.commons:commons-lang3:3.20.0")
+    implementation("org.apache.commons:commons-lang3:3.20.0")
 }
